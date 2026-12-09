@@ -1,9 +1,9 @@
 # github-notes
 
-**Git** is 
+**Git** is version control, meaning that this software keeps track of what the user does on the computer. Git also allows for two people to work on a document simultaneously, so people can collaborate on projects. 
 
-**Github** is 
+**Github** is a website where users can create an account and use Git software on a server. To expand, the projects people can make have version control on them
 
-**Repo** is
+**Repo** is  
 
-**Commit** is a save for the changes the user made, and for each of these saves, the user can write a description for it. Clicking the option that says "history" shows the different versions that the user had committed, and the changes made in each particular version will be highlighted in green. The hash number is identifier of 
+**Commit** is a save for the changes the user made, and for each of these saves, the user can write a description for it. Clicking the option that says "history" shows the different versions that the user had committed, and the changes made in each particular version will be highlighted in green. The hash number is unique to every commit to act as what identifies the respective commit versions. 
